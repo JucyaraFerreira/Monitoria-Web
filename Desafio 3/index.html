@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Flexbox</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .galeria {
+            display: flex;
+            flex-wrap: wrap; /* quebra linha */
+            gap: 15px; /* espaço entre os itens */
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .cor {
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .cor:hover {
+            transform: scale(1.1); /* efeito hover */
+        }
+
+        /* cores diferentes */
+        .cor:nth-child(1) { background-color: #ff6b6b; }
+        .cor:nth-child(2) { background-color: #4ecdc4; }
+        .cor:nth-child(3) { background-color: #45b7d1; }
+        .cor:nth-child(4) { background-color: #f7d794; }
+        .cor:nth-child(5) { background-color: #786fa6; }
+        .cor:nth-child(6) { background-color: #e15f41; }
+    </style>
+</head>
+<body>
+
+    <div class="galeria">
+        <div class="cor"></div>
+        <div class="cor"></div>
+        <div class="cor"></div>
+        <div class="cor"></div>
+        <div class="cor"></div>
+        <div class="cor"></div>
+    </div>
+
+</body>
+</html>

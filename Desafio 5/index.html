@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Blog com Grid</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-areas:
+                "header header"
+                "main aside"
+                "footer footer";
+            grid-template-columns: 70% 30%;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        header {
+            grid-area: header;
+            background-color: #b22525;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            grid-area: main;
+            background-color: #c2c507;
+            padding: 20px;
+            min-height: 300px;
+        }
+
+        aside {
+            grid-area: aside;
+            background-color: #20c728;
+            padding: 20px;
+            min-height: 300px;
+        }
+
+        footer {
+            grid-area: footer;
+            background-color: #1c1c37;
+            color: rgb(255, 255, 255);
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="layout">
+        <header>
+            <h1>Blog 1 2 3 </h1>
+        </header>
+
+        <main>
+            <h2>Conteúdo Principal</h2>
+            <p>Pots do blog</p>
+        </main>
+
+        <aside>
+            <h2>Barra Lateral</h2>
+            <p>aqui fica os links e anuncios do blog</p>
+        </aside>
+
+        <footer>
+            <p>© 2026 - Blog 1 2 3</p>
+        </footer>
+    </div>
+
+</body>
+</html>
